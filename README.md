@@ -4,7 +4,7 @@
 **I'm Hamed Rohani**
 
 ### 🔭 I'm currently working on
-InkDes — an email marketing and campaign platform with an email studio, contact management, campaign flows, and unsubscribe flows. Stack: Next.js, React 19, Prisma, pnpm monorepo, AWS Lambda, Vercel.
+EmailUX — an email marketing and campaign platform with an email studio, contact management, campaign flows, and unsubscribe flows. Stack: Next.js, React 19, Prisma, pnpm monorepo, AWS Lambda, Vercel. (EmailUX initially named InkDes)
 
 iClasser - an educational platform for schools and teachers to manage courses and build courses using AI. 
 
