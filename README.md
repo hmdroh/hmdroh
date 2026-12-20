@@ -18,11 +18,11 @@ I'm a senior full-stack engineer with more than 10 years of shipping web product
 ## What I build on my own
 
 - **[iClasser](https://iclasser.com)**: a learning platform for schools and teachers, on web and mobile. Teachers manage their courses and build new ones with AI help.
-- **[InkDes](https://inkdes.com)** (also called EmailUX): an email design studio for non-coders and an email marketing platform for developers. Next.js, React 19, Prisma, AWS Lambda, Vercel, in a pnpm monorepo.
-- **@inkdes-email/components**: an open source React component library for building emails that hold up across email clients.
-- **Afghan School 7**: an iOS app built with Expo, React Native and TypeScript.
-- **[3sbrows.com](https://3sbrows.com)**: appointment scheduling in Next.js and TypeScript, with SMS reminders through AWS SNS.
-- **[Tekka Game](https://tekkagame.xyz)**: a multiplayer card game for Android and iOS, where I was engineering architect.
+- **[EmailUX](https://emailux.com)** (also called EmailUX): an email design studio for non-coders and an email marketing platform for developers. Next.js, React 19, Prisma, AWS Lambda, Vercel, in a pnpm monorepo.
+- **@emailux/components**: an open source React component library for building emails that hold up across email clients.
+- **Afghan School 7**: an iOS app built with Expo, React Native, iClasser Rest API and TypeScript.
+- **(Scheduling Software for iClasser)**: appointment scheduling in Next.js and TypeScript, with SMS reminders through AWS SNS.
+- **[Video Games)**: a multiplayer mobile games for Android and iOS, where I was engineering architect.
 
 ## Where I started
 
